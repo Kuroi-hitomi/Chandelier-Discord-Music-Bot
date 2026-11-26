@@ -1,0 +1,7 @@
+discord.py[voice]>=2.6,<3
+# discord.py 2.7.1 是按 davey 0.1.x 的接口写的。davey 0.2.0 改成了需要额外调用
+# prepare_transition/execute_transition 才会启用加密密钥，discord.py 没调用，
+# 结果是机器人“在说话”（绿圈亮）但大家都听不到。等 discord.py 适配 0.2 之后再放开。
+davey>=0.1.0,<0.2
+yt-dlp[default]
+python-dotenv>=1.0

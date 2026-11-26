@@ -1,0 +1,5 @@
+* text=auto
+# Files that run on the Linux server must keep LF line endings
+*.sh      text eol=lf
+*.service text eol=lf
+*.timer   text eol=lf

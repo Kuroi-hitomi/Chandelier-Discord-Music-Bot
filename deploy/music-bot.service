@@ -1,0 +1,20 @@
+# systemd 服务模板：setup.sh 会替换 __APP_DIR__ 和 __USER__ 后安装到
+# /etc/systemd/system/music-bot.service
+[Unit]
+Description=Discord Music Bot (Chandelier)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=__USER__
+WorkingDirectory=__APP_DIR__
+EnvironmentFile=/etc/music-bot.env
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONIOENCODING=utf-8
+ExecStart=__APP_DIR__/venv/bin/python __APP_DIR__/main.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

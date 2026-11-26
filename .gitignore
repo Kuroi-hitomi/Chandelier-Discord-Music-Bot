@@ -1,0 +1,29 @@
+# --- Secrets: never commit ---
+.env
+cookies.txt
+*.env
+
+# --- Large local binaries (GitHub rejects files over 100 MB) ---
+ffmpeg.exe
+ffmpeg/
+
+# --- Local debug dumps of yt-dlp output (contain signed media URLs) ---
+one_song_info.json
+playlist_info.json
+
+# --- Personal notes (Chinese deployment notes; README covers deployment) ---
+DEPLOY.md
+bot problem.txt
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

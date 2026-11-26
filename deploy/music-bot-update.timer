@@ -1,0 +1,10 @@
+# 每天检查一次 yt-dlp 更新。服务器默认是 UTC 时间：10:00 UTC = 北京时间 18:00 = 美西凌晨 2:00/3:00
+[Unit]
+Description=Daily yt-dlp update check for the Discord music bot
+
+[Timer]
+OnCalendar=*-*-* 10:00:00 UTC
+Persistent=true
+
+[Install]
+WantedBy=timers.target

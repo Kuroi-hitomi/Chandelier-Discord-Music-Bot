@@ -1,0 +1,9 @@
+# 由 music-bot-update.timer 触发：检查并更新 yt-dlp
+[Unit]
+Description=Update yt-dlp for the Discord music bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash __APP_DIR__/deploy/update-ytdlp.sh
